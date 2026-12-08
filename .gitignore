@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+backend/data/*.db
+backend/data/*.db-*
+backend/.env
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Planning runtime
+.planning/*/.attached
+.planning/*/.stop_blocks
+.planning/*/.nonce
+.planning/*/.attestation
